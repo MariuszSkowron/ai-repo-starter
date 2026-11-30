@@ -30,10 +30,10 @@
     "rename-project": "tsx ./scripts/rename-project.ts"
   },
   "dependencies": {
-    "@mikro-orm/core": "^7.2.8",
-    "@mikro-orm/migrations": "^7.2.8",
-    "@mikro-orm/postgresql": "^7.2.8",
-    "better-auth": "1.7.19",
+    "@mikro-orm/core": "^7.2.12",
+    "@mikro-orm/migrations": "^7.2.12",
+    "@mikro-orm/postgresql": "^7.2.12",
+    "better-auth": "1.7.28",
     "kysely": "^0.29.8",
     "next": "16.4.6",
     "pg": "^8.23.1",
@@ -43,16 +43,16 @@
     "zod": "^4.6.7"
   },
   "devDependencies": {
-    "@mikro-orm/cli": "^7.2.8",
+    "@mikro-orm/cli": "^7.2.12",
     "@playwright/test": "^1.65.0",
-    "@storybook/addon-a11y": "^10.6.7",
-    "@storybook/react-vite": "^10.6.7",
+    "@storybook/addon-a11y": "^10.6.9",
+    "@storybook/react-vite": "^10.6.9",
     "@types/node": "^22",
     "@types/pg": "^8.23.1",
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "@vitest/coverage-v8": "^4.1.12",
-    "axe-core": "4.14.0",
+    "axe-core": "4.14.1",
     "cross-env": "^10.1.0",
     "eslint": "^9",
     "eslint-config-next": "16.4.6",
@@ -60,7 +60,7 @@
     "storybook": "^10.6.7",
     "tsx": "^4.23.15",
     "typescript": "^5",
-    "vite": "^8.3.7",
+    "vite": "^8.4.0",
     "vitest": "^4.1.12"
   }
 }
